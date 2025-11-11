@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Collaborative Canvas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="toolbar">
+      
+      <button id="brushBtn" class="tool-btn active">Brush</button>
+      <button id="eraserBtn" class="tool-btn">Eraser</button>
+      <input id="color" type="color" value="#000000" />
+      <input id="width" type="range" min="1" max="40" value="4" />
+      <button id="undo">Undo</button>
+      <button id="redo">Redo</button>
+      <span id="userList"></span>
+    </div>
+    <div id="canvasWrap">
+      <canvas id="c"></canvas>
+    </div>
+  </div>
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+  <script src="websocket.js"></script>
+  <script src="canvas.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
